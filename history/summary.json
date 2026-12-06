@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 141,
-    "timeDay": 67,
+    "timeDay": 84,
     "timeWeek": 215,
-    "timeMonth": 168,
+    "timeMonth": 166,
     "timeYear": 119,
     "dailyMinutesDown": {
       "2026-04-17": 68
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 172,
-    "timeDay": 94,
-    "timeWeek": 191,
-    "timeMonth": 166,
+    "timeDay": 70,
+    "timeWeek": 187,
+    "timeMonth": 163,
     "timeYear": 156,
     "dailyMinutesDown": {
       "2025-12-19": 26,
@@ -48,11 +48,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sites.rajlabs.in.ico",
     "slug": "nginx-homelab",
     "status": "down",
-    "uptime": "16.22%",
+    "uptime": "16.32%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "27.27%",
+    "uptimeYear": "27.54%",
     "time": 143,
     "timeDay": 0,
     "timeWeek": 0,
@@ -322,8 +322,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   }
 ]
